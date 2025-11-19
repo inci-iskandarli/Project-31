@@ -1,0 +1,31 @@
+html {
+    scroll-behavior: smooth;
+
+}
+
+body{
+    font-family: "Baloo Tamma 2", cursive;
+    background: rgb(24, 28, 28)
+
+}
+.navigation-link {
+    
+    border: 2px solid transparent;
+
+}
+
+.navigation-link:hover {
+    text-decoration: none;
+    border-bottom: 2px solid #580808;
+    transition: 0.5s ease;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.col-3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
